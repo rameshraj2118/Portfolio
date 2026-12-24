@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="computer" viewBox="0 0 500 420" aria-label="Retro orange computer" role="img">
+<defs><pattern id="keys" width="22" height="15" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="19" height="12" rx="3" fill="#fff6df" stroke="#211e19" stroke-width="2"/></pattern></defs>
+<ellipse cx="251" cy="362" rx="213" ry="30" fill="#dfdbcf"/>
+<g stroke="#211e19" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M360 280C490 260 495 327 430 327Q392 327 408 357"/>
+<g transform="rotate(-5 250 200)">
+<rect x="151" y="288" width="215" height="39" rx="12" fill="#201f1b"/>
+<path fill="#dc4817" d="M133 49H327Q345 49 362 62L405 97Q416 107 413 129L399 273Q397 294 375 301L328 313H139Z"/>
+<rect x="99" y="49" width="252" height="264" rx="26" fill="#ff712f"/>
+<path stroke="#ffa76b" d="M108 185V78Q108 58 128 58H321"/>
+<rect x="119" y="70" width="211" height="170" rx="26" fill="#bd421d"/>
+<rect x="132" y="86" width="185" height="143" rx="25" fill="#282925"/>
+<path stroke="#484941" stroke-width="7" d="M144 141V116Q144 98 159 98H193"/>
+<path stroke="#ffedc9" stroke-width="12" d="m184 135 32 26-32 24M237 187h32"/>
+<circle cx="139" cy="275" r="10" fill="#ffe0a0"/>
+<path stroke-width="9" d="M237 275h75"/>
+<path d="M369 150v52m10-45v49m10-42v46m10-39v42" stroke-width="5"/>
+</g>
+<path fill="#c1ac89" d="m64 365 254-32v19l-25 48-229-14Z"/>
+<path fill="#fff2d6" d="m64 365 40-45 214 13-25 50Z"/>
+<path fill="url(#keys)" stroke="none" transform="matrix(1 .07 -.68 .85 110 326)" d="M0 0h198v45H0Z"/>
+<path fill="#fff4dd" stroke-width="2" d="m138 356 93 6-8 10-93-6Z"/>
+<g transform="rotate(14 399 367)">
+<rect x="368" y="341" width="64" height="51" rx="25" fill="#c6ae89"/>
+<rect x="368" y="334" width="64" height="50" rx="25" fill="#fff2d6"/>
+<path d="M370 355h60m-30 0v-20" stroke-width="3"/>
+</g>
+<path fill="#ff7234" d="M57 88Q55 116 32 119Q55 122 57 149Q60 123 82 119Q59 115 57 88ZM444 211Q442 233 423 236Q442 239 444 262Q448 240 466 236Q448 233 444 211Z"/>
+<path d="m390 46 12-24m6 39 25-16m-10 34 22-3M54 254v26m-13-13h26"/>
+</g></svg>
